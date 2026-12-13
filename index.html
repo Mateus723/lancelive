@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LanceLive — Leilões ao vivo de colecionáveis (em validação)</title>
+<meta name="description" content="Marketplace brasileiro de live commerce e leilões de colecionáveis. Em validação com vendedores fundadores.">
+<style>
+:root{--bg:#0d0a1a;--card:#17122b;--card2:#1e1838;--roxo:#7c3aed;--roxo2:#a78bfa;--texto:#f3f0ff;--muted:#b8b0d9;--verde:#34d399;--borda:#2e2560}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--texto);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.55}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:26px;font-weight:800}.logo span{color:var(--roxo2)}
+.badge{background:#2a1b52;color:var(--roxo2);border:1px solid var(--borda);padding:6px 14px;border-radius:999px;font-size:13px;font-weight:600}
+.hero{padding:56px 0 40px;text-align:center}
+.hero h1{font-size:clamp(32px,6vw,54px);line-height:1.12;font-weight:800}
+.hero h1 em{color:var(--roxo2);font-style:normal}
+.hero p{color:var(--muted);font-size:18px;max-width:720px;margin:20px auto 0}
+.aviso{max-width:720px;margin:26px auto 0;background:#241a45;border:1px solid var(--borda);border-radius:14px;padding:16px 20px;font-size:15px}
+.aviso b{color:var(--verde)}
+.cta{display:inline-block;margin-top:30px;background:var(--roxo);color:#fff;font-weight:700;font-size:17px;padding:16px 34px;border-radius:14px;text-decoration:none}
+.cta:hover{background:#6d28d9}
+section{padding:48px 0}
+h2{font-size:clamp(24px,4vw,34px);text-align:center;margin-bottom:14px}
+.sub{text-align:center;color:var(--muted);max-width:680px;margin:0 auto 34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--borda);border-radius:18px;padding:24px}
+.card h3{font-size:18px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15px}
+.num{width:38px;height:38px;border-radius:12px;background:var(--roxo);display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:14px}
+.nichos{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.nicho{background:var(--card2);border:1px solid var(--borda);padding:10px 18px;border-radius:999px;font-weight:600;font-size:15px}
+.telas{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;align-items:start}
+.telas figure{background:var(--card);border:1px solid var(--borda);border-radius:18px;padding:14px}
+.telas img{width:100%;border-radius:12px;display:block}
+.telas figcaption{color:var(--muted);font-size:14px;text-align:center;padding-top:12px}
+.formbox{max-width:620px;margin:0 auto;background:var(--card);border:1px solid var(--borda);border-radius:22px;padding:34px 30px}
+.formbox label{display:block;font-weight:600;margin:18px 0 6px;font-size:15px}
+.formbox input,.formbox select{width:100%;background:#0f0b21;border:1px solid var(--borda);border-radius:12px;color:var(--texto);padding:14px;font-size:16px}
+.formbox button{width:100%;margin-top:26px;background:var(--roxo);color:#fff;border:0;font-weight:700;font-size:17px;padding:16px;border-radius:14px;cursor:pointer}
+.formbox button:hover{background:#6d28d9}
+.radio{display:flex;gap:12px;margin-top:8px}
+.radio label{flex:1;background:#0f0b21;border:1px solid var(--borda);border-radius:12px;padding:14px;text-align:center;cursor:pointer;margin:0}
+.radio input{width:auto;margin-right:8px}
+.nota{color:var(--muted);font-size:13px;text-align:center;margin-top:16px}
+footer{padding:40px 0 56px;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid var(--borda)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo">⚖️ Lance<span>Live</span></div>
+  <div class="badge">🔴 Em validação · Vagas de fundador</div>
+</header>
+
+<div class="hero">
+  <h1>Seu leilão ao vivo de colecionáveis, <em>sem lance perdido no chat</em> e sem calote</h1>
+  <p>O LanceLive está sendo construído para quem já vende cards, figurinhas, sneakers, Hot Wheels e camisas em live — com leilão organizado, Pix protegido e comprador verificado.</p>
+  <div class="aviso">Transparência total: <b>a plataforma ainda não existe.</b> Estamos validando com vendedores reais antes de construir. Quem entrar agora é <b>vendedor fundador</b>: ajuda a desenhar o produto e entra primeiro, com condição especial de comissão no lançamento.</div>
+  <a class="cta" href="#espera">Quero ser vendedor fundador</a>
+</div>
+
+<section>
+  <h2>As dores de quem vende em live hoje</h2>
+  <p class="sub">Se você faz leilão em grupo, live ou DM, provavelmente já passou por isso:</p>
+  <div class="grid">
+    <div class="card"><h3>💬 Lance perdido no chat</h3><p>Comentário some, dois dão o mesmo lance, ninguém sabe quem ganhou. Disputa e retrabalho toda live.</p></div>
+    <div class="card"><h3>🚫 Calote e sumiço</h3><p>Arrematou, prometeu Pix e desapareceu. Você perde a venda e o lote fica travado.</p></div>
+    <div class="card"><h3>📲 Pix manual e conferência</h3><p>Chave no chat, print de comprovante, planilha na mão. Tempo que deveria ser vendendo.</p></div>
+    <div class="card"><h3>⚖️ Disputa sem registro</h3><p>"Eu dei o lance antes", "a carta veio diferente". Sem histórico auditado, sobra pra você resolver no grito.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Como o LanceLive funcionaria</h2>
+  <p class="sub">Modelo inspirado no live commerce que já funciona lá fora, adaptado ao Brasil e ao Pix.</p>
+  <div class="grid">
+    <div class="card"><div class="num">1</div><h3>Você abre a live</h3><p>Fila de lotes pronta, câmera no item, leilão de segundos com botão de lance para o comprador.</p></div>
+    <div class="card"><div class="num">2</div><h3>Leilão justo, anti-snipe</h3><p>Lance nos últimos segundos prorroga o tempo. Todo lance registrado e auditado, sem discussão de quem ganhou.</p></div>
+    <div class="card"><div class="num">3</div><h3>Pix com custódia</h3><p>O comprador paga na hora e o valor fica retido até confirmar entrega e autenticidade. Sem calote, sem golpe dos dois lados.</p></div>
+    <div class="card"><div class="num">4</div><h3>Repasse rápido</h3><p>Confirmou, o dinheiro cai na sua conta via Pix. Comissão estimada na casa de 8% sobre a venda, sem mensalidade para começar.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Para quais nichos</h2>
+  <div class="nichos">
+    <div class="nicho">🃏 Cards TCG (Pokémon, Yu-Gi-Oh!, One Piece)</div>
+    <div class="nicho">⚽ Figurinhas e álbuns</div>
+    <div class="nicho">👟 Sneakers</div>
+    <div class="nicho">🚗 Hot Wheels e miniaturas</div>
+    <div class="nicho">👕 Camisas históricas</div>
+    <div class="nicho">🎮 Games e mídia física</div>
+    <div class="nicho">🪙 Moedas e cédulas</div>
+    <div class="nicho">🦸 Action figures</div>
+  </div>
+</section>
+
+<section>
+  <h2>O protótipo</h2>
+  <p class="sub">Telas do conceito que estamos validando com vendedores antes de desenvolver.</p>
+  <div class="telas">
+    <figure><img src="img/home.png" alt="Tela inicial do LanceLive com lives ao vivo"><figcaption>Salas ao vivo e categorias</figcaption></figure>
+    <figure><img src="img/lote.png" alt="Detalhe do lote com histórico de mercado"><figcaption>Detalhe do lote e histórico de preços</figcaption></figure>
+    <figure><img src="img/vendedor.png" alt="Painel de vendas do vendedor"><figcaption>Painel do vendedor e fila de lotes</figcaption></figure>
+    <figure><img src="img/estudio.png" alt="Estúdio do leiloeiro"><figcaption>Estúdio do leiloeiro com martelo e anti-snipe</figcaption></figure>
+  </div>
+</section>
+
+<section id="espera">
+  <h2>Lista de espera de fundadores</h2>
+  <p class="sub">Sem compromisso e sem custo. A gente conversa com você antes de qualquer lançamento — sua dor decide o que entra primeiro no produto.</p>
+  <form class="formbox" action="https://formsubmit.co/mateusricardo29@outlook.com" method="POST">
+    <input type="hidden" name="_subject" value="LanceLive — novo cadastro na lista de espera">
+    <input type="hidden" name="_captcha" value="false">
+    <label>Você quer...</label>
+    <div class="radio">
+      <label><input type="radio" name="perfil" value="Vendedor" checked>Vender em live</label>
+      <label><input type="radio" name="perfil" value="Comprador">Comprar</label>
+    </div>
+    <label for="nome">Seu nome ou nome da loja/perfil</label>
+    <input id="nome" name="nome" required placeholder="Ex.: RetroCards Brasil">
+    <label for="contato">WhatsApp ou e-mail</label>
+    <input id="contato" name="contato" required placeholder="(00) 90000-0000 ou voce@email.com">
+    <label for="nicho">Seu nicho principal</label>
+    <select id="nicho" name="nicho">
+      <option>Cards TCG</option><option>Figurinhas</option><option>Sneakers</option>
+      <option>Hot Wheels / miniaturas</option><option>Camisas</option>
+      <option>Games</option><option>Moedas</option><option>Action figures</option><option>Outro</option>
+    </select>
+    <label for="onde">Hoje você vende onde?</label>
+    <select id="onde" name="vende_hoje">
+      <option>Live própria (Instagram/TikTok/YouTube)</option>
+      <option>Grupo de Facebook/WhatsApp</option>
+      <option>Jamble ou outra plataforma</option>
+      <option>Marketplace (Shopee/Mercado Livre)</option>
+      <option>Ainda não vendo</option>
+    </select>
+    <label for="dor">Qual sua maior dor vendendo hoje? (opcional)</label>
+    <input id="dor" name="maior_dor" placeholder="Ex.: calote depois do leilão">
+    <button type="submit">Entrar na lista de fundadores</button>
+    <p class="nota">Projeto em validação, sem data de lançamento prometida. Seus dados são usados só para contato sobre o LanceLive.</p>
+  </form>
+</section>
+
+<section>
+  <h2>E para quem compra?</h2>
+  <p class="sub">Comprador também entra na lista: leilão com registro auditado, pagamento protegido até confirmar o item e histórico de preços para não pagar acima do mercado. É só marcar "Comprar" no formulário acima.</p>
+</section>
+
+<footer>LanceLive · Marketplace brasileiro de live commerce de colecionáveis · Projeto em validação — 2026</footer>
+</div>
+</body>
+</html>
